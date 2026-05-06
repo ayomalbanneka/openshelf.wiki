@@ -6,36 +6,36 @@
 <h2>🗺️ Navigation</h2>
 <h3>Getting Started</h3>
 <ul>
-<li><a href="https://claude.ai/chat/Project-Overview">Project Overview</a></li>
-<li><a href="https://claude.ai/chat/Architecture">Architecture</a></li>
-<li><a href="https://claude.ai/chat/Local-Development-Setup">Local Development Setup</a></li>
-<li><a href="https://claude.ai/chat/Environment-Variables">Environment Variables</a></li>
+<li><a href="https://github.com/ayomalbanneka/openshelf/wiki/Project-Overview">Project Overview</a></li>
+<li><a href="https://github.com/ayomalbanneka/openshelf/wiki/Architecture">Architecture</a></li>
+<li><a href="https://github.com/ayomalbanneka/openshelf/wiki/Local-Development-Setup">Local Development Setup</a></li>
+<li><a href="https://github.com/ayomalbanneka/openshelf/wiki/Environment-Variables">Environment Variables</a></li>
 </ul>
 <h3>Development</h3>
 <ul>
-<li><a href="https://claude.ai/chat/Git-Flow-and-Branching-Strategy">Git Flow &amp; Branching Strategy</a></li>
-<li><a href="https://claude.ai/chat/Coding-Standards">Coding Standards</a></li>
-<li><a href="https://claude.ai/chat/API-Reference">API Reference</a></li>
-<li><a href="https://claude.ai/chat/Database-Schema">Database Schema</a></li>
+<li><a href="https://github.com/ayomalbanneka/openshelf/wiki/Git-Flow-and-Branching-Strategy">Git Flow &amp; Branching Strategy</a></li>
+<li><a href="https://github.com/ayomalbanneka/openshelf/wiki/Coding-Standards">Coding Standards</a></li>
+<li><a href="https://github.com/ayomalbanneka/openshelf/wiki/API-Reference">API Reference</a></li>
+<li><a href="https://github.com/ayomalbanneka/openshelf/wiki/Database-Schema">Database Schema</a></li>
 </ul>
 <h3>Infrastructure</h3>
 <ul>
-<li><a href="https://claude.ai/chat/Storage">Storage — MinIO &amp; Cloudflare R2</a></li>
-<li><a href="https://claude.ai/chat/Docker">Docker &amp; Docker Compose</a></li>
-<li><a href="https://claude.ai/chat/CI-CD">CI/CD Pipelines</a></li>
+<li><a href="https://github.com/ayomalbanneka/openshelf/wiki/Storage">Storage — MinIO &amp; Cloudflare R2</a></li>
+<li><a href="https://github.com/ayomalbanneka/openshelf/wiki/Docker">Docker &amp; Docker Compose</a></li>
+<li><a href="https://github.com/ayomalbanneka/openshelf/wiki/CI-CD">CI/CD Pipelines</a></li>
 </ul>
 <h3>Contributing</h3>
 <ul>
-<li><a href="https://claude.ai/chat/Contributing">Contributing Guide</a></li>
-<li><a href="https://claude.ai/chat/Issue-and-PR-Workflow">Issue &amp; PR Workflow</a></li>
-<li><a href="https://claude.ai/chat/Roadmap">Roadmap</a></li>
+<li><a href="https://github.com/ayomalbanneka/openshelf/wiki/Contributing">Contributing Guide</a></li>
+<li><a href="https://github.com/ayomalbanneka/openshelf/wiki/Issue-and-PR-Workflow">Issue &amp; PR Workflow</a></li>
+<li><a href="https://github.com/ayomalbanneka/openshelf/wiki/Roadmap">Roadmap</a></li>
 </ul>
 <hr>
 <h2>🚀 Quick Links</h2>
 
 Resource | Link
 -- | --
-Repository | github.com/YOUR_USERNAME/openshelf
+Repository | github.com/ayomalbanneka/openshelf
 Issue Tracker | Issues
 Project Board | GitHub Project
 Discussions | GitHub Discussions
@@ -51,26 +51,26 @@ Welcome to the official wiki for **OpenShelf** — an open-source global e-libra
 ## 🗺️ Navigation
 
 ### Getting Started
-- [[Project Overview](https://claude.ai/chat/Project-Overview)](./Project-Overview)
-- [[Architecture](https://claude.ai/chat/Architecture)](./Architecture)
-- [[Local Development Setup](https://claude.ai/chat/Local-Development-Setup)](./Local-Development-Setup)
-- [[Environment Variables](https://claude.ai/chat/Environment-Variables)](./Environment-Variables)
+- [[Project Overview](https://github.com/ayomalbanneka/openshelf/wiki/Project-Overview)](./Project-Overview)
+- [[Architecture](https://github.com/ayomalbanneka/openshelf/wiki/Architecture)](./Architecture)
+- [[Local Development Setup](https://github.com/ayomalbanneka/openshelf/wiki/Local-Development-Setup)](./Local-Development-Setup)
+- [[Environment Variables](https://github.com/ayomalbanneka/openshelf/wiki/Environment-Variables)](./Environment-Variables)
 
 ### Development
-- [[Git Flow & Branching Strategy](https://claude.ai/chat/Git-Flow-and-Branching-Strategy)](./Git-Flow-and-Branching-Strategy)
-- [[Coding Standards](https://claude.ai/chat/Coding-Standards)](./Coding-Standards)
-- [[API Reference](https://claude.ai/chat/API-Reference)](./API-Reference)
-- [[Database Schema](https://claude.ai/chat/Database-Schema)](./Database-Schema)
+- [[Git Flow & Branching Strategy](https://github.com/ayomalbanneka/openshelf/wiki/Git-Flow-and-Branching-Strategy)](./Git-Flow-and-Branching-Strategy)
+- [[Coding Standards](https://github.com/ayomalbanneka/openshelf/wiki/Coding-Standards)](./Coding-Standards)
+- [[API Reference](https://github.com/ayomalbanneka/openshelf/wiki/API-Reference)](./API-Reference)
+- [[Database Schema](https://github.com/ayomalbanneka/openshelf/wiki/Database-Schema)](./Database-Schema)
 
 ### Infrastructure
-- [[Storage — MinIO & Cloudflare R2](https://claude.ai/chat/Storage)](./Storage)
-- [[Docker & Docker Compose](https://claude.ai/chat/Docker)](./Docker)
-- [[CI/CD Pipelines](https://claude.ai/chat/CI-CD)](./CI-CD)
+- [[Storage — MinIO & Cloudflare R2](https://github.com/ayomalbanneka/openshelf/wiki/Storage)](./Storage)
+- [[Docker & Docker Compose](https://github.com/ayomalbanneka/openshelf/wiki/Docker)](./Docker)
+- [[CI/CD Pipelines](https://github.com/ayomalbanneka/openshelf/wiki/CI-CD)](./CI-CD)
 
 ### Contributing
-- [[Contributing Guide](https://claude.ai/chat/Contributing)](./Contributing)
-- [[Issue & PR Workflow](https://claude.ai/chat/Issue-and-PR-Workflow)](./Issue-and-PR-Workflow)
-- [[Roadmap](https://claude.ai/chat/Roadmap)](./Roadmap)
+- [[Contributing Guide](https://github.com/ayomalbanneka/openshelf/wiki/Contributing)](./Contributing)
+- [[Issue & PR Workflow](https://github.com/ayomalbanneka/openshelf/wiki/Issue-and-PR-Workflow)](./Issue-and-PR-Workflow)
+- [[Roadmap](https://github.com/ayomalbanneka/openshelf/wiki/Roadmap)](./Roadmap)
 
 ---
 
@@ -78,10 +78,10 @@ Welcome to the official wiki for **OpenShelf** — an open-source global e-libra
 
 | Resource | Link |
 |---|---|
-| Repository | [[github.com/YOUR_USERNAME/openshelf](https://github.com/YOUR_USERNAME/openshelf)](https://github.com/YOUR_USERNAME/openshelf) |
-| Issue Tracker | [[Issues](https://github.com/YOUR_USERNAME/openshelf/issues)](https://github.com/YOUR_USERNAME/openshelf/issues) |
-| Project Board | [[GitHub Project](https://github.com/YOUR_USERNAME/openshelf/projects)](https://github.com/YOUR_USERNAME/openshelf/projects) |
-| Discussions | [[GitHub Discussions](https://github.com/YOUR_USERNAME/openshelf/discussions)](https://github.com/YOUR_USERNAME/openshelf/discussions) |
+| Repository | [(https://github.com/ayomalbanneka/openshelf)](https://github.com/ayomalbanneka/openshelf) |
+| Issue Tracker | [[Issues](https://github.com/ayomalbanneka/openshelf/issues)](https://github.com/ayomalbanneka/openshelf/issues) |
+| Project Board | [[GitHub Project](https://github.com/ayomalbanneka/openshelf/projects)](https://github.com/ayomalbanneka/openshelf/projects) |
+| Discussions | [[GitHub Discussions](https://github.com/ayomalbanneka/openshelf/discussions)](https://github.com/ayomalbanneka/openshelf/discussions) |
 
 ---
 

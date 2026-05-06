@@ -13,7 +13,7 @@ pnpm / npm | Latest | Package management
 
 <hr>
 <h2>1. Clone the Repository</h2>
-<pre><code class="language-bash">git clone https://github.com/YOUR_USERNAME/openshelf.git
+<pre><code class="language-bash">git clone https://github.com/ayomalbanneka/openshelf.git
 cd openshelf
 git checkout develop
 </code></pre>
@@ -26,7 +26,7 @@ cp backend/.env.example backend/.env
 # Frontend
 cp frontend/.env.example frontend/.env.local
 </code></pre>
-<p>See <a href="https://claude.ai/chat/Environment-Variables">Environment Variables</a> for a full reference of every variable.</p>
+<p>See <a href="README LINK">Environment Variables</a> for a full reference of every variable.</p>
 <hr>
 <h2>3. Start Docker Services</h2>
 <pre><code class="language-bash">docker compose up -d

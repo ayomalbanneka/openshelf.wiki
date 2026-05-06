@@ -78,7 +78,7 @@ Welcome to the official wiki for **OpenShelf** — an open-source global e-libra
 
 | Resource | Link |
 |---|---|
-| Repository | [(https://github.com/ayomalbanneka/openshelf)](https://github.com/ayomalbanneka/openshelf) |
+| Repository | [[Repository](https://github.com/ayomalbanneka/openshelf)](https://github.com/ayomalbanneka/openshelf) |
 | Issue Tracker | [[Issues](https://github.com/ayomalbanneka/openshelf/issues)](https://github.com/ayomalbanneka/openshelf/issues) |
 | Project Board | [[GitHub Project](https://github.com/ayomalbanneka/openshelf/projects)](https://github.com/ayomalbanneka/openshelf/projects) |
 | Discussions | [[GitHub Discussions](https://github.com/ayomalbanneka/openshelf/discussions)](https://github.com/ayomalbanneka/openshelf/discussions) |
